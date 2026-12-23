@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:hydrogen_crystal"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:hydrogen_crystal_shard",
+  "count": 9
+ }
+}

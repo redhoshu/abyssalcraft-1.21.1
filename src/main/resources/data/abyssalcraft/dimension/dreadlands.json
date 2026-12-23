@@ -1,0 +1,17 @@
+{
+  "type": "abyssalcraft:dreadlands",
+  "generator": {
+    "type": "abyssalcraft:ac",
+    "biome_source": {
+      "type": "abyssalcraft:ac",
+      "biomes": [
+        "abyssalcraft:dreadlands",
+        "abyssalcraft:dreadlands_forest",
+        "abyssalcraft:dreadlands_mountains",
+        "abyssalcraft:dreadlands_ocean",
+        "abyssalcraft:darklands_plains"
+      ]
+    },
+    "profile": "dreadlands"
+  }
+}

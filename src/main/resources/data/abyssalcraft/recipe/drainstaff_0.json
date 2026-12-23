@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " #%",
+  " ##",
+  "#  "
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:shadow_gem_shard"
+  },
+  "%": {
+   "item": "abyssalcraft:shard_of_oblivion"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:staff_of_rending"
+ }
+}

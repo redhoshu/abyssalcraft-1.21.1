@@ -1,0 +1,24 @@
+{
+  "config": {
+    "targets": [
+      {
+        "Name": "minecraft:iron_ore"
+      },
+      {
+        "Name": "minecraft:coal_ore"
+      }
+    ],
+    "min_y": 4,
+    "min_veins": 3,
+    "max_size": 0,
+    "max_veins": 8,
+    "dimension": "abyssalcraft:dreadlands",
+    "max_y": 31,
+    "ore": {
+      "Name": "abyssalcraft:coralium_ore"
+    },
+    "gate": "generate_coralium_ore",
+    "min_size": 0
+  },
+  "type": "abyssalcraft:ore_veins"
+}

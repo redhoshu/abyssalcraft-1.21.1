@@ -1,0 +1,105 @@
+{
+  "temperature": 0.6,
+  "downfall": 0.2,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 2759186,
+    "fog_color": 1970700,
+    "water_color": 7027246,
+    "water_fog_color": 2757648
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "abyssalcraft:depths_ghoul",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalcraft:abyssal_zombie",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 5
+      },
+      {
+        "type": "abyssalcraft:anti_abyssal_zombie",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_creeper",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_ghoul",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_player",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_skeleton",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_spider",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_zombie",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [
+      {
+        "type": "abyssalcraft:anti_pig",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_chicken",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:anti_cow",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "ambient": [
+      {
+        "type": "abyssalcraft:anti_bat",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

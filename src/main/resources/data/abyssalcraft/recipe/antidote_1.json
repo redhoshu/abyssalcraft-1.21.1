@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "neoforge:components",
+   "items": "minecraft:potion",
+   "components": {
+    "minecraft:potion_contents": {
+     "potion": "minecraft:water"
+    }
+   }
+  },
+  {
+   "item": "abyssalcraft:dreadwood_sapling"
+  },
+  {
+   "item": "abyssalcraft:dread_fragment"
+  },
+  {
+   "item": "abyssalcraft:shoggoth_flesh_dreadlands"
+  }
+ ],
+ "result": {
+  "id": "abyssalcraft:dread_antidote"
+ }
+}

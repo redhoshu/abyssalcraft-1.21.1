@@ -1,0 +1,44 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/brewing_stand"
+      }
+    },
+    {
+      "apply": {
+        "model": "abyssalcraft:block/brewing_stand_pipe"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "abyssalcraft:block/brewing_stand_pipe",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "abyssalcraft:block/brewing_stand_pipe",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "abyssalcraft:block/brewing_stand_pipe",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    }
+  ]
+}

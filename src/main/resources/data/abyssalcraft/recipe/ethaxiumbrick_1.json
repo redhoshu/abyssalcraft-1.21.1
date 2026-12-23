@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#",
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:ethaxium_brick_slab"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:chiseled_ethaxium_brick"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "&#&",
+  "#@#",
+  "%%%"
+ ],
+ "key": {
+  "@": {
+   "item": "abyssalcraft:refined_coralium_helmet"
+  },
+  "#": {
+   "item": "abyssalcraft:coralium_plate"
+  },
+  "%": {
+   "item": "abyssalcraft:refined_coralium_ingot"
+  },
+  "&": {
+   "item": "abyssalcraft:coralium_pearl"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:plated_coralium_helmet"
+ }
+}

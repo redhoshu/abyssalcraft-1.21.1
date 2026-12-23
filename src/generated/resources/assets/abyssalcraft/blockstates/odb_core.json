@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "explode=false": [
+      {
+        "model": "abyssalcraft:block/odbcore"
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 90
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 180
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 270
+      }
+    ],
+    "explode=true": [
+      {
+        "model": "abyssalcraft:block/odbcore"
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 90
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 180
+      },
+      {
+        "model": "abyssalcraft:block/odbcore",
+        "y": 270
+      }
+    ]
+  }
+}

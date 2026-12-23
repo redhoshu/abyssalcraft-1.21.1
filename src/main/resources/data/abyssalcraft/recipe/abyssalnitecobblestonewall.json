@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:elysian_cobblestone"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:elysian_cobblestone_wall",
+  "count": 6
+ }
+}

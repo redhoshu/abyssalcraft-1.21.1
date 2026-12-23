@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "explode=false": { "model": "abyssalcraft:block/odb" },
+    "explode=true": { "model": "abyssalcraft:block/odb" }
+  }
+}

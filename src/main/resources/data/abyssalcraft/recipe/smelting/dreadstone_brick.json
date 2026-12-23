@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:cracked_dreadstone_brick",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:dreadstone_brick"
+  },
+  "cookingtime": 200,
+  "experience": 0.1,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

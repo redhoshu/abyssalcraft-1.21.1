@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dark_ethaxium_brick"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dark_ethaxium_brick_stairs",
+  "count": 4
+ }
+}

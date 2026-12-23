@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "abyssalcraft:abyssal_swamp",
+  "features": [
+    "abyssalcraft:liquid_coralium_lake"
+  ],
+  "step": "lakes"
+}

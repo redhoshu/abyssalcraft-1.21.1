@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#$#",
+  "&%&",
+  "#&#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:darkstone_brick"
+  },
+  "$": {
+   "item": "minecraft:diamond"
+  },
+  "%": {
+   "item": "minecraft:glowstone"
+  },
+  "&": {
+   "item": "minecraft:obsidian"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:glowing_darkstone_bricks",
+  "count": 4
+ }
+}

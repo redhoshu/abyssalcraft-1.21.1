@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:ethaxium",
+    "abyssalcraft:ethaxium_brick",
+    "abyssalcraft:chiseled_ethaxium_brick",
+    "abyssalcraft:cracked_ethaxium_brick",
+    "abyssalcraft:ethaxium_brick_slab",
+    "abyssalcraft:ethaxium_brick_stairs",
+    "abyssalcraft:ethaxium_fence",
+    "abyssalcraft:dark_ethaxium_brick",
+    "abyssalcraft:chiseled_dark_ethaxium_brick",
+    "abyssalcraft:cracked_dark_ethaxium_brick",
+    "abyssalcraft:dark_ethaxium_brick_slab",
+    "abyssalcraft:dark_ethaxium_brick_stairs",
+    "abyssalcraft:dark_ethaxium_brick_fence",
+    "abyssalcraft:ethaxium_pillar",
+    "abyssalcraft:dark_ethaxium_pillar",
+    "abyssalcraft:materializer",
+    "abyssalcraft:block_of_ethaxium"
+  ]
+}

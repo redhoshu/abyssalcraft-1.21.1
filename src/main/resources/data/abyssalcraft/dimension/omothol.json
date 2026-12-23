@@ -1,0 +1,13 @@
+{
+  "type": "abyssalcraft:omothol",
+  "generator": {
+    "type": "abyssalcraft:ac",
+    "biome_source": {
+      "type": "abyssalcraft:ac",
+      "biomes": [
+        "abyssalcraft:omothol"
+      ]
+    },
+    "profile": "omothol"
+  }
+}

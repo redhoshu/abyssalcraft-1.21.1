@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "abyssalcraft:carbon_crystal"
+  },
+  {
+   "item": "abyssalcraft:hydrogen_crystal"
+  },
+  {
+   "item": "abyssalcraft:nitrogen_crystal"
+  },
+  {
+   "item": "abyssalcraft:oxygen_crystal"
+  },
+  {
+   "item": "abyssalcraft:phosphorus_crystal"
+  },
+  {
+   "item": "abyssalcraft:sulfur_crystal"
+  }
+ ],
+ "result": {
+  "id": "abyssalcraft:life_crystal"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "evil_animal",
+  "biomes": [
+    "minecraft:taiga",
+    "minecraft:plains",
+    "minecraft:forest",
+    "minecraft:savanna",
+    "minecraft:beach",
+    "minecraft:windswept_hills",
+    "minecraft:jungle",
+    "minecraft:savanna_plateau",
+    "minecraft:swamp",
+    "minecraft:snowy_plains",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:dark_forest"
+  ]
+}

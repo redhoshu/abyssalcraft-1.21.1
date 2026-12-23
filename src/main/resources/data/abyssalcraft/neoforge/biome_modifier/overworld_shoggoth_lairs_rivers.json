@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:shoggoth_lair_rivers",
+  "features": [
+    "abyssalcraft:overworld_shoggoth_lair_river"
+  ],
+  "step": "surface_structures"
+}

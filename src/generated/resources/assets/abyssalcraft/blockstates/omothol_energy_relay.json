@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model"
+    },
+    "facing=south": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model",
+      "x": -90
+    },
+    "facing=west": {
+      "model": "abyssalcraft:block/omothol_energy_relay_model",
+      "y": 270
+    }
+  }
+}

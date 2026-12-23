@@ -1,0 +1,21 @@
+{
+  "config": {
+    "targets": [
+      {
+        "Name": "abyssalcraft:abyssal_stone"
+      }
+    ],
+    "min_y": 5,
+    "min_veins": 5,
+    "max_size": 4,
+    "max_veins": 5,
+    "dimension": "abyssalcraft:abyssal_wasteland",
+    "max_y": 40,
+    "ore": {
+      "Name": "abyssalcraft:abyssal_gold_ore"
+    },
+    "gate": "generate_abyssal_gold_ore",
+    "min_size": 2
+  },
+  "type": "abyssalcraft:ore_veins"
+}

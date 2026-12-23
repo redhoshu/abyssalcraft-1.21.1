@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AA",
+  "AA"
+ ],
+ "key": {
+  "A": {
+   "item": "abyssalcraft:darkstone"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:darkstone_brick",
+  "count": 4
+ }
+}

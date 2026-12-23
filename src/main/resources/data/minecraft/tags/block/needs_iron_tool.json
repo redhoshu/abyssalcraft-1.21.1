@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssal_stone",
+    "abyssalcraft:abyssal_cobblestone",
+    "abyssalcraft:abyssal_stone_brick",
+    "abyssalcraft:chiseled_abyssal_stone_brick",
+    "abyssalcraft:cracked_abyssal_stone_brick",
+    "abyssalcraft:abyssal_stone_brick_slab",
+    "abyssalcraft:abyssal_stone_brick_stairs",
+    "abyssalcraft:abyssal_stone_brick_fence",
+    "abyssalcraft:abyssal_cobblestone_slab",
+    "abyssalcraft:abyssal_cobblestone_stairs",
+    "abyssalcraft:abyssal_cobblestone_wall",
+    "abyssalcraft:coralium_ore",
+    "abyssalcraft:abyssalnite_ore",
+    "abyssalcraft:nitre_ore",
+    "abyssalcraft:abyssal_iron_ore",
+    "abyssalcraft:abyssal_gold_ore",
+    "abyssalcraft:abyssal_diamond_ore",
+    "abyssalcraft:abyssal_nitre_ore",
+    "abyssalcraft:abyssal_abyssalnite_ore",
+    "abyssalcraft:block_of_abyssalnite"
+  ]
+}

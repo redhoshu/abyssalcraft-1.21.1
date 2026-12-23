@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:potassium_crystal"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:potassium_crystal_cluster"
+ }
+}

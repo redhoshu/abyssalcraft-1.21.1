@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "abyssalcraft:dreadlands_mountains",
+  "features": [
+    "abyssalcraft:dreadwood_tree_mountains"
+  ],
+  "step": "vegetal_decoration"
+}

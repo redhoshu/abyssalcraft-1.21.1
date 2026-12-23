@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:coralium_infused_stone",
+    "abyssalcraft:abyssal_coralium_ore",
+    "abyssalcraft:glowing_darkstone_bricks",
+    "abyssalcraft:calcified_stone",
+    "abyssalcraft:odb_core",
+    "abyssalcraft:altar"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=east": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 90
+    },
+    "active=false,facing=north": {
+      "model": "abyssalcraft:block/materializer"
+    },
+    "active=false,facing=south": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 270
+    },
+    "active=true,facing=east": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 90
+    },
+    "active=true,facing=north": {
+      "model": "abyssalcraft:block/materializer"
+    },
+    "active=true,facing=south": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "abyssalcraft:block/materializer",
+      "y": 270
+    }
+  }
+}

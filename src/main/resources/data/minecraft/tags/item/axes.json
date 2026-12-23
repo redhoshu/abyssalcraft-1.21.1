@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssalnite_axe",
+    "abyssalcraft:refined_coralium_axe",
+    "abyssalcraft:dreadium_axe",
+    "abyssalcraft:ethaxium_axe"
+  ]
+}

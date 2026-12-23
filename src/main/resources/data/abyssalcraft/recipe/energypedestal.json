@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#%#",
+  "#&#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:monolithstone"
+  },
+  "%": {
+   "item": "abyssalcraft:coralium_pearl"
+  },
+  "&": {
+   "item": "abyssalcraft:shadow_gem"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:overworld_energy_pedestal"
+ }
+}

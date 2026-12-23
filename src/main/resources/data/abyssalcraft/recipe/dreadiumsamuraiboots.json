@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#%#",
+  "&&&"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dread_cloth"
+  },
+  "%": {
+   "item": "abyssalcraft:dreadium_boots"
+  },
+  "&": {
+   "item": "abyssalcraft:dreadwood_planks"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dreadium_samurai_boots"
+ }
+}

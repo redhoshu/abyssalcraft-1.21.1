@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=east": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 90
+    },
+    "active=false,facing=north": {
+      "model": "abyssalcraft:block/research_table"
+    },
+    "active=false,facing=south": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 270
+    },
+    "active=true,facing=east": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 90
+    },
+    "active=true,facing=north": {
+      "model": "abyssalcraft:block/research_table"
+    },
+    "active=true,facing=south": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "abyssalcraft:block/research_table",
+      "y": 270
+    }
+  }
+}

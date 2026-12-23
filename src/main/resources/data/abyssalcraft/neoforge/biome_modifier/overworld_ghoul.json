@@ -1,0 +1,10 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "ghoul",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:desert",
+    "minecraft:taiga",
+    "minecraft:savanna"
+  ]
+}

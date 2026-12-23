@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:calcium_crystal_fragment"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:calcium_crystal_shard"
+ }
+}

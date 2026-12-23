@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "abyssalcraft:block/portal_anchor"
+    },
+    "active=true": {
+      "model": "abyssalcraft:block/portal_anchor_active"
+    }
+  }
+}

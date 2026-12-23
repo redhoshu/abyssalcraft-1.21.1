@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "%%%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:nitrogen_crystal_shard"
+  },
+  "%": {
+   "item": "abyssalcraft:oxygen_crystal_shard"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:nitrate_crystal_shard"
+ }
+}

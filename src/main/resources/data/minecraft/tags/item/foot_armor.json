@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssalnite_boots",
+    "abyssalcraft:refined_coralium_boots",
+    "abyssalcraft:plated_coralium_boots",
+    "abyssalcraft:depths_boots",
+    "abyssalcraft:dreadium_boots",
+    "abyssalcraft:dreadium_samurai_boots",
+    "abyssalcraft:ethaxium_boots"
+  ]
+}

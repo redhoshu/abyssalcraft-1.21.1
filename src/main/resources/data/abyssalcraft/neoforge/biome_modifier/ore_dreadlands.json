@@ -1,0 +1,11 @@
+{
+  "features": [
+    "abyssalcraft:ore_dreadlands_dreaded",
+    "abyssalcraft:ore_dreadlands_abyssalnite_big"
+  ],
+  "step": "underground_ores",
+  "type": "neoforge:add_features",
+  "biomes": [
+    "abyssalcraft:dreadlands"
+  ]
+}

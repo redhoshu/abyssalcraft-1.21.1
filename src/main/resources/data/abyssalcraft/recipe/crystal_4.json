@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:oxygen_crystal_cluster"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:oxygen_crystal",
+  "count": 9
+ }
+}

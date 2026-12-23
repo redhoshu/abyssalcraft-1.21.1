@@ -1,0 +1,9 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "dark_offspring",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_spruce_taiga"
+  ]
+}

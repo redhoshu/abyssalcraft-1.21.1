@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 4
+  },
+  "ingredient": {
+    "item": "abyssalcraft:coin"
+  },
+  "cookingtime": 200,
+  "experience": 0.5,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

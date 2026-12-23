@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "abyssalcraft:dreadlands",
+    "abyssalcraft:dreadlands_forest",
+    "abyssalcraft:dreadlands_mountains",
+    "abyssalcraft:purged"
+  ],
+  "features": [
+    "abyssalcraft:dreadlands_stalagmite"
+  ],
+  "step": "surface_structures"
+}

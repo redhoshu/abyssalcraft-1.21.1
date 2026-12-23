@@ -1,0 +1,13 @@
+{
+  "features": [
+    "abyssalcraft:ore_darklands_dreadlands_abyssalnite"
+  ],
+  "step": "underground_ores",
+  "type": "neoforge:add_features",
+  "biomes": [
+    "abyssalcraft:darklands_plains",
+    "abyssalcraft:darklands_forest",
+    "abyssalcraft:darklands_hills",
+    "abyssalcraft:darklands_mountains"
+  ]
+}

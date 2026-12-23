@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#%#",
+  "#%#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:darklands_oak_planks"
+  },
+  "%": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:darklands_oak_fence",
+  "count": 3
+ }
+}

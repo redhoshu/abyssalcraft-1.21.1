@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:darklands",
+  "features": [
+    "abyssalcraft:darklands_stalagmite"
+  ],
+  "step": "surface_structures"
+}

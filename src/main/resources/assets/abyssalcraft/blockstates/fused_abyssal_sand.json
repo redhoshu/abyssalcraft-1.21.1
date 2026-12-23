@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "abyssalcraft:block/fused_abyssal_sand"
+      },
+      {
+        "model": "abyssalcraft:block/fused_abyssal_sand",
+        "y": 90
+      },
+      {
+        "model": "abyssalcraft:block/fused_abyssal_sand",
+        "y": 180
+      },
+      {
+        "model": "abyssalcraft:block/fused_abyssal_sand",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "size": [
+    13,
+    13,
+    13
+  ],
+  "markers": [
+    {
+      "meta": "redstone_torch:east",
+      "pos": [
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "redstone_torch:north",
+      "pos": [
+        4,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "redstone_torch:east",
+      "pos": [
+        4,
+        7,
+        6
+      ]
+    },
+    {
+      "meta": "redstone_torch:south",
+      "pos": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "ladder:north",
+      "pos": [
+        6,
+        1,
+        7
+      ]
+    },
+    {
+      "meta": "ladder:north",
+      "pos": [
+        6,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "ladder:north",
+      "pos": [
+        6,
+        3,
+        7
+      ]
+    },
+    {
+      "meta": "ladder:north",
+      "pos": [
+        6,
+        4,
+        7
+      ]
+    },
+    {
+      "meta": "redstone_torch:south",
+      "pos": [
+        6,
+        7,
+        4
+      ]
+    },
+    {
+      "meta": "redstone_torch:north",
+      "pos": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "meta": "redstone_torch:south",
+      "pos": [
+        7,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "redstone_torch:north",
+      "pos": [
+        8,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "redstone_torch:west",
+      "pos": [
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "meta": "redstone_torch:west",
+      "pos": [
+        9,
+        2,
+        6
+      ]
+    }
+  ]
+}

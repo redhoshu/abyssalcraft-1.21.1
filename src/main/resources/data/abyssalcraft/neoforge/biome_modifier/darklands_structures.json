@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:darklands",
+  "features": [
+    "abyssalcraft:darklands_gen_shrines",
+    "abyssalcraft:darklands_gen_rituals",
+    "abyssalcraft:darklands_gen_houses",
+    "abyssalcraft:darklands_gen_misc",
+    "abyssalcraft:darklands_gen_any"
+  ],
+  "step": "surface_structures"
+}

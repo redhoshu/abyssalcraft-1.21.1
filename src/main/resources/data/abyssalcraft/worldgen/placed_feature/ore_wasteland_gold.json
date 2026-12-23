@@ -1,0 +1,9 @@
+{
+  "placement": [
+    {
+      "count": 1,
+      "type": "minecraft:count"
+    }
+  ],
+  "feature": "abyssalcraft:ore_wasteland_gold"
+}

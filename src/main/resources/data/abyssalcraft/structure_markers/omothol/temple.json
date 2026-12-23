@@ -1,0 +1,33 @@
+{
+  "size": [
+    27,
+    17,
+    28
+  ],
+  "markers": [
+    {
+      "meta": "statue_center",
+      "pos": [
+        13,
+        5,
+        8
+      ]
+    },
+    {
+      "meta": "statue_left",
+      "pos": [
+        8,
+        5,
+        13
+      ]
+    },
+    {
+      "meta": "statue_right",
+      "pos": [
+        18,
+        5,
+        13
+      ]
+    }
+  ]
+}

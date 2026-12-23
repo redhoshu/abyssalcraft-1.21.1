@@ -1,0 +1,22 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.abyssalcraft.blinding_light"
+  },
+  "effects": {},
+  "max_cost": {
+    "base": 31,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 14,
+    "per_level_above_first": 0
+  },
+  "primary_items": "minecraft:shield",
+  "slots": [
+    "offhand"
+  ],
+  "supported_items": "minecraft:shield",
+  "weight": 10
+}

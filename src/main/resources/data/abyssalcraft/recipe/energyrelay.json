@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##%",
+  "#&#",
+  "##%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:monolithstone"
+  },
+  "%": {
+   "item": "abyssalcraft:shadow_gem_shard"
+  },
+  "&": {
+   "item": "abyssalcraft:shadow_gem"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:pe_relay"
+ }
+}

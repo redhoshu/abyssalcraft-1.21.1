@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "abyssalcraft:darklands_plains",
+    "abyssalcraft:darklands_hills",
+    "abyssalcraft:darklands_mountains",
+    "abyssalcraft:dark_realm"
+  ],
+  "features": [
+    "abyssalcraft:darklands_oak_tree_sparse"
+  ],
+  "step": "vegetal_decoration"
+}

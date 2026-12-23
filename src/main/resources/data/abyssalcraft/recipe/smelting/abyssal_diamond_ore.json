@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:abyssal_diamond_ore"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssalnite_chestplate",
+    "abyssalcraft:refined_coralium_chestplate",
+    "abyssalcraft:plated_coralium_chestplate",
+    "abyssalcraft:depths_chestplate",
+    "abyssalcraft:dreadium_chestplate",
+    "abyssalcraft:dreadium_samurai_chestplate",
+    "abyssalcraft:ethaxium_chestplate"
+  ]
+}

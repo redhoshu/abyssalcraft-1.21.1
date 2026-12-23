@@ -1,0 +1,157 @@
+{
+  "temperature": 0.6,
+  "downfall": 0.2,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 1315870,
+    "fog_color": 789524,
+    "water_color": 2234931,
+    "water_fog_color": 657426
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:zombie",
+        "weight": 50,
+        "minCount": 1,
+        "maxCount": 5
+      },
+      {
+        "type": "minecraft:skeleton",
+        "weight": 50,
+        "minCount": 1,
+        "maxCount": 5
+      },
+      {
+        "type": "abyssalcraft:depths_ghoul",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalcraft:abyssal_zombie",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 5
+      },
+      {
+        "type": "abyssalcraft:skeleton_goliath",
+        "weight": 15,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:shadow_creature",
+        "weight": 70,
+        "minCount": 3,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalcraft:shadow_monster",
+        "weight": 50,
+        "minCount": 2,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:shadow_beast",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:dread_spawn",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:dreadling",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:chagaroth_fist",
+        "weight": 2,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:demon_pig",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:demon_cow",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:demon_chicken",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:demon_sheep",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:greater_dread_spawn",
+        "weight": 5,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:dreadguard",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:lesser_dreadbeast",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:shadow_creature",
+        "weight": 70,
+        "minCount": 3,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalcraft:shadow_monster",
+        "weight": 50,
+        "minCount": 2,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalcraft:shadow_beast",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:dreaded_ghoul",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

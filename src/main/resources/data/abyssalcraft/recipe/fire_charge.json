@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:gunpowder"
+  },
+  {
+   "item": "minecraft:blaze_powder"
+  },
+  {
+   "item": "abyssalcraft:charcoal_lump"
+  }
+ ],
+ "result": {
+  "id": "minecraft:fire_charge",
+  "count": 3
+ }
+}

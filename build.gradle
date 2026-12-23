@@ -1,0 +1,309 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        // 开发用：直接进已有存档，便于核对 JEI 分类与配方页（这些只在进入世界后才注册）
+        clientProbe {
+            client()
+            programArguments.addAll '--quickPlaySingleplayer', 'New World'
+            programArguments.addAll '--width', '1600', '--height', '900'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // 实体图库探针：-Pgallery=true 时进入世界后把全部实体摆成网格并自动截图
+            systemProperty 'abyssalcraft.gallery', (project.findProperty('gallery') ?: 'false').toString()
+            // 只拍某些实体：-Pfilter=dragon
+            systemProperty 'abyssalcraft.gallery.filter', (project.findProperty('filter') ?: '').toString()
+            // 供品渲染探针：-Pdisplayprobe=true 时自动摆基座/祭坛并验证客户端同步
+            systemProperty 'abyssalcraft.displayprobe', (project.findProperty('displayprobe') ?: 'false').toString()
+            // 卷轴施法探针：-Pspellprobe=true 时用真实右键包验证瞬发/蓄力/方块目标三种施法路径
+            systemProperty 'abyssalcraft.spellprobe', (project.findProperty('spellprobe') ?: 'false').toString()
+        // 汇聚附魔仪式探针：-Pritualprobe=true 时摆祭坛+八基座并真实右键开坛，核对产物魔咒
+        systemProperty 'abyssalcraft.ritualprobe', (project.findProperty('ritualprobe') ?: 'false').toString()
+        // 世界生成探针：-Pworldprobe=true 时进黑暗之地数结构方块与实体
+        systemProperty 'abyssalcraft.worldprobe', (project.findProperty('worldprobe') ?: 'false').toString()
+        // 建筑探针：-Pstructureprobe=true 时用 /place 硬放结构/特征并数产物
+        systemProperty 'abyssalcraft.structureprobe', (project.findProperty('structureprobe') ?: 'false').toString()
+    // 地形/结构全量核查探针：-Pterrainprobe=true 时校验地形特征注册、群系接线与硬放产物
+    systemProperty 'abyssalcraft.terrainprobe', (project.findProperty('terrainprobe') ?: 'false').toString()
+        // 修格斯生物质探针：-Pbiomassprobe=true 时验证生物质刷怪/独石化与主世界巢穴特征
+        systemProperty 'abyssalcraft.biomassprobe', (project.findProperty('biomassprobe') ?: 'false').toString()
+        // 附魔/工具/PE 探针：-Penchantprobe=true 时校验 5 附魔注册与生效、工具数值、PE 补给链路
+        systemProperty 'abyssalcraft.enchantprobe', (project.findProperty('enchantprobe') ?: 'false').toString()
+        if ((project.findProperty('biomassprobe') ?: 'false').toString() == 'true') {
+            systemProperty 'abyssalcraft.biomassdebug', '1'
+        }
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            // 展示馆生成：-Pshowcase=true 时在超平坦新世界盖馆、摆齐全部物品与实体、存盘关服
+            systemProperty 'abyssalcraft.showcase', (project.findProperty('showcase') ?: 'false').toString()
+            // 展示馆自检：-Pshowcaseverify=true 时重新载入存档、统计物品框与展品生物后关服
+            systemProperty 'abyssalcraft.showcaseverify', (project.findProperty('showcaseverify') ?: 'false').toString()
+            // 查扎哈尔创造模式反应自检：-Pjzaharprobe=true
+            systemProperty 'abyssalcraft.jzaharprobe', (project.findProperty('jzaharprobe') ?: 'false').toString()
+            // 结构密度自检：-Pdensityprobe=true
+            systemProperty 'abyssalcraft.densityprobe', (project.findProperty('densityprobe') ?: 'false').toString()
+            // 台词系统自检：-Pdialogprobe=true（配合 -Pdialoglog=true 把每句台词写进日志）
+            systemProperty 'abyssalcraft.dialogprobe', (project.findProperty('dialogprobe') ?: 'false').toString()
+            systemProperty 'abyssalcraft.dialoglog', (project.findProperty('dialoglog') ?: 'false').toString()
+            // 灵魂物品传输自检：-Pspiritprobe=true
+            systemProperty 'abyssalcraft.spiritprobe', (project.findProperty('spiritprobe') ?: 'false').toString()
+            // 书创建祭坛自检：-Paltarprobe=true
+            systemProperty 'abyssalcraft.altarprobe', (project.findProperty('altarprobe') ?: 'false').toString()
+            // 反物质效果与解药自检：-Peffectprobe=true
+            systemProperty 'abyssalcraft.effectprobe', (project.findProperty('effectprobe') ?: 'false').toString()
+            // 传送门安置器自检：-Pgatewayprobe=true
+            systemProperty 'abyssalcraft.gatewayprobe', (project.findProperty('gatewayprobe') ?: 'false').toString()
+            // 守门者之杖 + 一次性传送门自检：-Pstaffprobe=true
+            systemProperty 'abyssalcraft.staffprobe', (project.findProperty('staffprobe') ?: 'false').toString()
+            // 死灵之书内容自检：-Pbookprobe=true
+            systemProperty 'abyssalcraft.bookprobe', (project.findProperty('bookprobe') ?: 'false').toString()
+            // Boss 攻击 AI 自检：-Pbossaiprobe=true
+            systemProperty 'abyssalcraft.bossaiprobe', (project.findProperty('bossaiprobe') ?: 'false').toString()
+            // 扎哈尔死亡演出自检：-Pjzahardeathprobe=true
+            systemProperty 'abyssalcraft.jzahardeathprobe', (project.findProperty('jzahardeathprobe') ?: 'false').toString()
+        // 硬核模式自检：-Phardcoreprobe=true
+        systemProperty 'abyssalcraft.hardcoreprobe', (project.findProperty('hardcoreprobe') ?: 'false').toString()
+        // 配置项自检：-Pconfigprobe=true
+        systemProperty 'abyssalcraft.configprobe', (project.findProperty('configprobe') ?: 'false').toString()
+        // 实体属性逐表核对：-Pentstatprobe=true
+        systemProperty 'abyssalcraft.entstatprobe', (project.findProperty('entstatprobe') ?: 'false').toString()
+        // 方块属性全表导出：-Pblkstatprobe=true
+        systemProperty 'abyssalcraft.blkstatprobe', (project.findProperty('blkstatprobe') ?: 'false').toString()
+        // 挖掘等级核对：-Ptooltierprobe=true
+        systemProperty 'abyssalcraft.tooltierprobe', (project.findProperty('tooltierprobe') ?: 'false').toString()
+        // 工具属性核对：-Ptoolstatprobe=true
+        systemProperty 'abyssalcraft.toolstatprobe', (project.findProperty('toolstatprobe') ?: 'false').toString()
+        // 护甲数值核对：-Parmorstatprobe=true
+        systemProperty 'abyssalcraft.armorstatprobe', (project.findProperty('armorstatprobe') ?: 'false').toString()
+        // 堆叠上限核对：-Pstackprobe=true
+        systemProperty 'abyssalcraft.stackprobe', (project.findProperty('stackprobe') ?: 'false').toString()
+        // 药水与酿造核对：-Ppotionprobe=true
+        systemProperty 'abyssalcraft.potionprobe', (project.findProperty('potionprobe') ?: 'false').toString()
+        // 食物数值与食用效果核对：-Pfoodprobe=true
+        systemProperty 'abyssalcraft.foodprobe', (project.findProperty('foodprobe') ?: 'false').toString()
+        // 生物属性全量核对：-Pattrprobe=true
+        systemProperty 'abyssalcraft.attrprobe', (project.findProperty('attrprobe') ?: 'false').toString()
+        // 语言键覆盖核对：-Plangprobe=true
+        systemProperty 'abyssalcraft.langprobe', (project.findProperty('langprobe') ?: 'false').toString()
+        // 行为 goal 全量核对：-Pgoalprobe=true
+        systemProperty 'abyssalcraft.goalprobe', (project.findProperty('goalprobe') ?: 'false').toString()
+        // 碰撞箱与经验掉落核对：-Psizeprobe=true
+        systemProperty 'abyssalcraft.sizeprobe', (project.findProperty('sizeprobe') ?: 'false').toString()
+        // 近战/漫游 AI 速度参数核对：-Pmeleeaiprobe=true
+        systemProperty 'abyssalcraft.meleeaiprobe', (project.findProperty('meleeaiprobe') ?: 'false').toString()
+    // 护甲药水效果 + 修格斯弹射物免疫：-Parmorprobe=true
+    systemProperty 'abyssalcraft.armorprobe', (project.findProperty('armorprobe') ?: 'false').toString()
+        // 卷轴制作与施法自检：-Pscrollprobe=true
+        systemProperty 'abyssalcraft.scrollprobe', (project.findProperty('scrollprobe') ?: 'false').toString()
+        // 新增两张卷轴（矿工 / 自由）自检：-Pnewscrollprobe=true
+        systemProperty 'abyssalcraft.newscrollprobe', (project.findProperty('newscrollprobe') ?: 'false').toString()
+        // 水晶袋槽位过滤自检：-Pcrystalbagprobe=true
+        systemProperty 'abyssalcraft.crystalbagprobe', (project.findProperty('crystalbagprobe') ?: 'false').toString()
+        // 全机器/全容器槽位校验自检：-Pslotauditprobe=true
+        systemProperty 'abyssalcraft.slotauditprobe', (project.findProperty('slotauditprobe') ?: 'false').toString()
+        // 机器配方表自检：-Precipesprobe=true
+        systemProperty 'abyssalcraft.recipesprobe', (project.findProperty('recipesprobe') ?: 'false').toString()
+        // 工作台配方 JSON 自检：-Precipejsonprobe=true
+        systemProperty 'abyssalcraft.recipejsonprobe', (project.findProperty('recipejsonprobe') ?: 'false').toString()
+        // 掉落表自检：-Plootprobe=true
+        systemProperty 'abyssalcraft.lootprobe', (project.findProperty('lootprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.plagueprobe', (project.findProperty('plagueprobe') ?: 'false').toString()
+        // 残骸商人交易/剪毛/发怒自检：-Premnantprobe=true
+        systemProperty 'abyssalcraft.remnantprobe', (project.findProperty('remnantprobe') ?: 'false').toString()
+// 修格斯软泥方块自检：-Pooeprobe=true
+systemProperty 'abyssalcraft.ooeprobe', (project.findProperty('ooeprobe') ?: 'false').toString()
+// 拟态火焰 + 恶魔动物放火自检：-Pmimicprobe=true
+systemProperty 'abyssalcraft.mimicprobe', (project.findProperty('mimicprobe') ?: 'false').toString()
+    // 四条环境仪式（净化/治疫/清理/侵染）自检：-Pclimateprobe=true
+    systemProperty 'abyssalcraft.climateprobe', (project.findProperty('climateprobe') ?: 'false').toString()
+    // J'zahar 神殿 + 单生物生成方块自检：-Ptempleprobe=true
+    systemProperty 'abyssalcraft.templeprobe', (project.findProperty('templeprobe') ?: 'false').toString()
+// 湮灭弹 ODB / ODBc 链路自检：-Podbprobe=true
+systemProperty 'abyssalcraft.odbprobe', (project.findProperty('odbprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.structuredensityprobe', (project.findProperty('structuredensityprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.structurespacingprobe', (project.findProperty('structurespacingprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.spawnweightprobe', (project.findProperty('spawnweightprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.portalprobe', (project.findProperty('portalprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.recipeprobe', (project.findProperty('recipeprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.recipeaudit', (project.findProperty('recipeaudit') ?: 'false').toString()
+systemProperty 'abyssalcraft.particleprobe', (project.findProperty('particleprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.oreprobe', (project.findProperty('oreprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.spawnlistprobe', (project.findProperty('spawnlistprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.dreadbiomeprobe', (project.findProperty('dreadbiomeprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.ritualparticleprobe', (project.findProperty('ritualparticleprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.omothollandmarkprobe', (project.findProperty('omothollandmarkprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.lootprobe', (project.findProperty('lootprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.plagueprobe', (project.findProperty('plagueprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.psdlprobe', (project.findProperty('psdlprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.soundprobe', (project.findProperty('soundprobe') ?: 'false').toString()
+    systemProperty 'abyssalcraft.necromancyprobe', (project.findProperty('necromancyprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.infectprobe', (project.findProperty('infectprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.blockdropprobe', (project.findProperty('blockdropprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.moblootprobe', (project.findProperty('moblootprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.blocktagprobe', (project.findProperty('blocktagprobe') ?: 'false').toString()
+systemProperty 'abyssalcraft.mutexprobe', (project.findProperty('mutexprobe') ?: 'false').toString()
+// 第 75 批：水晶袋四尺寸容量 + The Dev Blade + 三条原作 tooltip：-Pitem75probe=true
+systemProperty 'abyssalcraft.item75probe', (project.findProperty('item75probe') ?: 'false').toString()
+// 第 76 批：结晶器/转化器燃料驱动核对：-Pfuelprobe=true
+systemProperty 'abyssalcraft.fuelprobe', (project.findProperty('fuelprobe') ?: 'false').toString()
+// 第 77 批：跨维度笼捕获/放生/容量核对：-Pcageprobe=true
+systemProperty 'abyssalcraft.cageprobe', (project.findProperty('cageprobe') ?: 'false').toString()
+// 第 78 批：方块物品 tooltip（壁画 WIP / 衰败神像两行）：-Pblocktip78probe=true
+systemProperty 'abyssalcraft.blocktip78probe', (project.findProperty('blocktip78probe') ?: 'false').toString()
+// 第 79 批：物品层原作 tooltip 全表：-Pitemtip79probe=true
+systemProperty 'abyssalcraft.itemtip79probe', (project.findProperty('itemtip79probe') ?: 'false').toString()
+// 第 80 批：工具/法杖族 tooltip 逐行对齐：-Pstafftip80probe=true
+systemProperty 'abyssalcraft.stafftip80probe', (project.findProperty('stafftip80probe') ?: 'false').toString()
+// 第 81 批：灵魂石板物品行为 + 装饰雕像：-Ptablet81probe=true
+systemProperty 'abyssalcraft.tablet81probe', (project.findProperty('tablet81probe') ?: 'false').toString()
+// 第 82 批：卷轴提示回到原作一行：-Pscroll82probe=true
+systemProperty 'abyssalcraft.scroll82probe', (project.findProperty('scroll82probe') ?: 'false').toString()
+    // 第 83 批：撕裂基座四类能量：-Prending83probe=true
+    systemProperty 'abyssalcraft.rending83probe', (project.findProperty('rending83probe') ?: 'false').toString()
+    // 第 84 批：撕裂基座外观状态与能量搬运：-Ppedestal84probe=true
+    systemProperty 'abyssalcraft.pedestal84probe', (project.findProperty('pedestal84probe') ?: 'false').toString()
+    // 第 85 批：PE 机器方块物品层（容量表 / 提示行 / 掉落保能量）：-Ppeitem85probe=true
+    systemProperty 'abyssalcraft.peitem85probe', (project.findProperty('peitem85probe') ?: 'false').toString()
+    // 第 86 批：献祭祭坛方块实体：-Paltar86probe=true
+    systemProperty 'abyssalcraft.altar86probe', (project.findProperty('altar86probe') ?: 'false').toString()
+    // 第 87 批：衰败神像方块实体：-Pidol87probe=true
+    systemProperty 'abyssalcraft.idol87probe', (project.findProperty('idol87probe') ?: 'false').toString()
+    // 第 88 批：tiered 能量容器补 GUI：-Pcontainer88probe=true
+    systemProperty 'abyssalcraft.container88probe', (project.findProperty('container88probe') ?: 'false').toString()
+    // 第 89 批：无维度款能量中继器：-Prelay89probe=true
+    systemProperty 'abyssalcraft.relay89probe', (project.findProperty('relay89probe') ?: 'false').toString()
+    // 第 90 批：中继器定向收 / 发（FACING、range、遮挡、红石停）：-Prelay90probe=true
+    systemProperty 'abyssalcraft.relay90probe', (project.findProperty('relay90probe') ?: 'false').toString()
+    // 第 91 批：雕像 → 收集器供能链路 / 收集器不自产 / 能量容器 20×2：-Pstatue91probe=true
+    systemProperty 'abyssalcraft.statue91probe', (project.findProperty('statue91probe') ?: 'false').toString()
+    // 第 92 批：能量沉积器 = 9×9 黑暗之地化（不是给石板充电）：-Pdepositioner92probe=true
+    systemProperty 'abyssalcraft.depositioner92probe', (project.findProperty('depositioner92probe') ?: 'false').toString()
+    // 第 93 批：IEnergyCollector 三种实现（收集器/基座/献祭祭坛）都要被雕像供能：-Pcollector93probe=true
+    systemProperty 'abyssalcraft.collector93probe', (project.findProperty('collector93probe') ?: 'false').toString()
+    // 第 94 批：能量扰乱表（27 条）：-Pdisruption94probe=true
+    systemProperty 'abyssalcraft.disruption94probe', (project.findProperty('disruption94probe') ?: 'false').toString()
+
+// 第 95 批：研究条目 + 解锁条件引擎：-Presearch95probe=true
+systemProperty 'abyssalcraft.research95probe', (project.findProperty('research95probe') ?: 'false').toString()
+
+// 第 96 批：知识点 + 供奉物：-Pknowledge96probe=true
+systemProperty 'abyssalcraft.knowledge96probe', (project.findProperty('knowledge96probe') ?: 'false').toString()
+
+// 第 97 批：法术几何 + 目标判定：-Pspell97probe=true
+systemProperty 'abyssalcraft.spell97probe', (project.findProperty('spell97probe') ?: 'false').toString()
+
+// 第 98 批：卷轴 PE 支付语义：-Pscroll98probe=true
+systemProperty 'abyssalcraft.scroll98probe', (project.findProperty('scroll98probe') ?: 'false').toString()
+
+// 第 99 批：维度数据表 + 维度动作表：-Pdimension99probe=true
+systemProperty 'abyssalcraft.dimension99probe', (project.findProperty('dimension99probe') ?: 'false').toString()
+
+// 第 100 批：扰乱事件 + 客户端通知包：-Pdisruption100probe=true
+systemProperty 'abyssalcraft.disruption100probe', (project.findProperty('disruption100probe') ?: 'false').toString()
+
+// 第 101 批：首门维度配置接入维度表：-Pdimension101probe=true
+systemProperty 'abyssalcraft.dimension101probe', (project.findProperty('dimension101probe') ?: 'false').toString()
+
+// 第 102 批：祭坛单格容器交互：-Paltar102probe=true
+systemProperty 'abyssalcraft.altar102probe', (project.findProperty('altar102probe') ?: 'false').toString()
+
+// 第 103 批：状态转换器 tablet 状态 + 模型 #-1 清理：-Pstatetransformer103probe=true
+systemProperty 'abyssalcraft.statetransformer103probe', (project.findProperty('statetransformer103probe') ?: 'false').toString()
+
+// 第 104 批：放逐法术的传送语义（64/96 两段范围、20 次重试、128 颗粒子）：-Pspell104probe=true
+systemProperty 'abyssalcraft.spell104probe', (project.findProperty('spell104probe') ?: 'false').toString()
+
+// 第 105 批：门户维度染色 + overlay：-Pportal105probe=true
+systemProperty 'abyssalcraft.portal105probe', (project.findProperty('portal105probe') ?: 'false').toString()
+
+// 第 106 批：能量中继器 6 向碰撞箱 + 手搭模型：-Prelay106probe=true
+systemProperty 'abyssalcraft.relay106probe', (project.findProperty('relay106probe') ?: 'false').toString()
+
+// 第 107 批：仪式供品的变体敏感度（水瓶 ≠ 任意药水）：-Poffering107probe=true
+systemProperty 'abyssalcraft.offering107probe', (project.findProperty('offering107probe') ?: 'false').toString()
+
+// 第 108 批：结晶器/嬗变器的产物数量 + 结晶输入的药水变体：-Pcrystal108probe=true
+systemProperty 'abyssalcraft.crystal108probe', (project.findProperty('crystal108probe') ?: 'false').toString()
+
+// 第 110 批：死灵之书逐页体检：-Pnecro110probe=true
+systemProperty 'abyssalcraft.necro110probe', (project.findProperty('necro110probe') ?: 'false').toString()
+
+// 第 111 批：死灵之书逐页 + 逐界面「渲染取数」体检：-Pnecro111probe=true
+systemProperty 'abyssalcraft.necro111probe', (project.findProperty('necro111probe') ?: 'false').toString()
+
+// 第 109 批：战利品表加载与抽样：-Ploot109probe=true
+systemProperty 'abyssalcraft.loot109probe', (project.findProperty('loot109probe') ?: 'false').toString()
+
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+// 1:1 复刻原作资产时，同一个路径可能同时出现在 src/main 与 datagen 产物里（例如手写的
+// blockstates 覆盖 datagen 生成的同名文件）。这里让先出现的（src/main）胜出，避免重复条目报错。
+tasks.named('processResources', ProcessResources) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+dependencies {
+    // JEI：本地 API 包（maven.blamejared.com 的 TLS 吊销检查在本机离线，已预先下载）
+    compileOnly files('libs/jei-api.jar', 'libs/jei-common-api.jar')
+    // 仅开发环境：把完整 JEI 放进运行期，便于进游戏核对分类
+    runtimeOnly files('libs/jei-full.jar')
+}
+
+// 将 gradle.properties 的版本信息注入 neoforge.mods.toml
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "abyssalcraft:monolithstone"
+  },
+  {
+   "item": "minecraft:clay_ball"
+  },
+  {
+   "item": "minecraft:cyan_dye"
+  }
+ ],
+ "result": {
+  "id": "abyssalcraft:decorative_cthulhu_statue"
+ }
+}

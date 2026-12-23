@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#&$",
+  "%%%",
+  "% %"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:torch"
+  },
+  "%": {
+   "tag": "minecraft:planks"
+  },
+  "$": {
+   "item": "minecraft:feather"
+  },
+  "&": {
+   "item": "minecraft:paper"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:research_table"
+ }
+}

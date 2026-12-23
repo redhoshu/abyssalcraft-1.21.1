@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssal_zombie",
+    "abyssalcraft:chagaroth",
+    "abyssalcraft:chagaroth_spawn",
+    "abyssalcraft:depths_ghoul",
+    "abyssalcraft:dread_spawn",
+    "abyssalcraft:dreadguard",
+    "abyssalcraft:gatekeeper_minion",
+    "abyssalcraft:greater_dread_spawn",
+    "abyssalcraft:greater_shoggoth",
+    "abyssalcraft:lesser_dreadbeast",
+    "abyssalcraft:lesser_shoggoth",
+    "abyssalcraft:omothol_ghoul",
+    "abyssalcraft:remnant",
+    "abyssalcraft:sacthoth",
+    "abyssalcraft:shadow_beast",
+    "abyssalcraft:shadow_creature",
+    "abyssalcraft:shadow_monster",
+    "abyssalcraft:shoggoth"
+  ]
+}

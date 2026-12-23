@@ -1,0 +1,713 @@
+{
+  "size": [
+    11,
+    5,
+    14
+  ],
+  "markers": [
+    {
+      "meta": "crystal0",
+      "pos": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal1",
+      "pos": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal2",
+      "pos": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal3",
+      "pos": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal44",
+      "pos": [
+        6,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal45",
+      "pos": [
+        7,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal46",
+      "pos": [
+        8,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal47",
+      "pos": [
+        9,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "crystal4",
+      "pos": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal5",
+      "pos": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal6",
+      "pos": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal7",
+      "pos": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal48",
+      "pos": [
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal49",
+      "pos": [
+        7,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal50",
+      "pos": [
+        8,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal51",
+      "pos": [
+        9,
+        2,
+        3
+      ]
+    },
+    {
+      "meta": "crystal8",
+      "pos": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal9",
+      "pos": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal10",
+      "pos": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal11",
+      "pos": [
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal52",
+      "pos": [
+        6,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal53",
+      "pos": [
+        7,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal54",
+      "pos": [
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal55",
+      "pos": [
+        9,
+        2,
+        4
+      ]
+    },
+    {
+      "meta": "crystal12",
+      "pos": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal13",
+      "pos": [
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal14",
+      "pos": [
+        3,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal15",
+      "pos": [
+        4,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal56",
+      "pos": [
+        6,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal57",
+      "pos": [
+        7,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal58",
+      "pos": [
+        8,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal59",
+      "pos": [
+        9,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "crystal16",
+      "pos": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal17",
+      "pos": [
+        2,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal18",
+      "pos": [
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal19",
+      "pos": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal60",
+      "pos": [
+        6,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal61",
+      "pos": [
+        7,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal62",
+      "pos": [
+        8,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal63",
+      "pos": [
+        9,
+        2,
+        6
+      ]
+    },
+    {
+      "meta": "crystal20",
+      "pos": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal21",
+      "pos": [
+        2,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal22",
+      "pos": [
+        3,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal23",
+      "pos": [
+        4,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal64",
+      "pos": [
+        6,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal65",
+      "pos": [
+        7,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal66",
+      "pos": [
+        8,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal67",
+      "pos": [
+        9,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "crystal24",
+      "pos": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal25",
+      "pos": [
+        2,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal26",
+      "pos": [
+        3,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal27",
+      "pos": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal68",
+      "pos": [
+        6,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal69",
+      "pos": [
+        7,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal70",
+      "pos": [
+        8,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal71",
+      "pos": [
+        9,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "crystal28",
+      "pos": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal29",
+      "pos": [
+        2,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal30",
+      "pos": [
+        3,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal31",
+      "pos": [
+        4,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal72",
+      "pos": [
+        6,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal73",
+      "pos": [
+        7,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal74",
+      "pos": [
+        8,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal75",
+      "pos": [
+        9,
+        2,
+        9
+      ]
+    },
+    {
+      "meta": "crystal32",
+      "pos": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal33",
+      "pos": [
+        2,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal34",
+      "pos": [
+        3,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal35",
+      "pos": [
+        4,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal76",
+      "pos": [
+        6,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal77",
+      "pos": [
+        7,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal78",
+      "pos": [
+        8,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal79",
+      "pos": [
+        9,
+        2,
+        10
+      ]
+    },
+    {
+      "meta": "crystal36",
+      "pos": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal37",
+      "pos": [
+        2,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal38",
+      "pos": [
+        3,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal39",
+      "pos": [
+        4,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal80",
+      "pos": [
+        6,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal81",
+      "pos": [
+        7,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal82",
+      "pos": [
+        8,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal83",
+      "pos": [
+        9,
+        2,
+        11
+      ]
+    },
+    {
+      "meta": "crystal40",
+      "pos": [
+        1,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal41",
+      "pos": [
+        2,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal42",
+      "pos": [
+        3,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal43",
+      "pos": [
+        4,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal84",
+      "pos": [
+        6,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal85",
+      "pos": [
+        7,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal86",
+      "pos": [
+        8,
+        2,
+        12
+      ]
+    },
+    {
+      "meta": "crystal87",
+      "pos": [
+        9,
+        2,
+        12
+      ]
+    }
+  ]
+}

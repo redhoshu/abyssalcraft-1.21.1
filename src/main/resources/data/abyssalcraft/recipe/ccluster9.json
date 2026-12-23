@@ -1,0 +1,35 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  },
+  {
+   "item": "abyssalcraft:coralium_gem"
+  }
+ ],
+ "result": {
+  "id": "abyssalcraft:ccluster9"
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "demon_animal",
+  "biomes": "#minecraft:is_nether"
+}

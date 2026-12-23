@@ -1,0 +1,169 @@
+{
+  "size": [
+    13,
+    5,
+    16
+  ],
+  "markers": [
+    {
+      "meta": "treasure",
+      "pos": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        6,
+        0,
+        3
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        10,
+        0,
+        3
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        6,
+        3,
+        4
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        10,
+        3,
+        4
+      ]
+    },
+    {
+      "meta": "tree",
+      "pos": [
+        4,
+        2,
+        5
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        2,
+        0,
+        7
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        6,
+        0,
+        7
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        10,
+        0,
+        7
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        6,
+        3,
+        8
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        10,
+        3,
+        8
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        2,
+        0,
+        12
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        6,
+        0,
+        12
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        10,
+        0,
+        12
+      ]
+    },
+    {
+      "meta": "tree",
+      "pos": [
+        8,
+        2,
+        13
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        2,
+        3,
+        13
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        6,
+        3,
+        13
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        10,
+        3,
+        13
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "size": [
+    9,
+    5,
+    11
+  ],
+  "markers": [
+    {
+      "meta": "treasure",
+      "pos": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        6,
+        0,
+        3
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        6,
+        3,
+        4
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        2,
+        0,
+        7
+      ]
+    },
+    {
+      "meta": "treasure",
+      "pos": [
+        6,
+        0,
+        7
+      ]
+    },
+    {
+      "meta": "tree",
+      "pos": [
+        4,
+        2,
+        8
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "meta": "tombstone",
+      "pos": [
+        6,
+        3,
+        8
+      ]
+    }
+  ]
+}

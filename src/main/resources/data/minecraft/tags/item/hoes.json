@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssalnite_hoe",
+    "abyssalcraft:refined_coralium_hoe",
+    "abyssalcraft:dreadium_hoe",
+    "abyssalcraft:ethaxium_hoe"
+  ]
+}

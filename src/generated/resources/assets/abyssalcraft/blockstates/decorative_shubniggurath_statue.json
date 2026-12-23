@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "abyssalcraft:block/decorative_shubniggurath_statue_block"
+    },
+    "facing=north": {
+      "model": "abyssalcraft:block/decorative_shubniggurath_statue_block"
+    },
+    "facing=south": {
+      "model": "abyssalcraft:block/decorative_shubniggurath_statue_block"
+    },
+    "facing=west": {
+      "model": "abyssalcraft:block/decorative_shubniggurath_statue_block"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tilted=false": {
+      "model": "abyssalcraft:block/rendingpedestal"
+    },
+    "tilted=true": {
+      "model": "abyssalcraft:block/rendingpedestal_tilted"
+    }
+  }
+}

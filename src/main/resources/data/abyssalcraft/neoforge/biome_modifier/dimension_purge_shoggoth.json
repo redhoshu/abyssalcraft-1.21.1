@@ -1,0 +1,20 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "purge_shoggoth",
+  "biomes": [
+    "abyssalcraft:abyssal_wasteland",
+    "abyssalcraft:abyssal_desert",
+    "abyssalcraft:abyssal_plateau",
+    "abyssalcraft:abyssal_swamp",
+    "abyssalcraft:coralium_lake",
+    "abyssalcraft:darklands_plains",
+    "abyssalcraft:darklands_forest",
+    "abyssalcraft:darklands_hills",
+    "abyssalcraft:darklands_mountains",
+    "abyssalcraft:dreadlands",
+    "abyssalcraft:cor_swamp",
+    "abyssalcraft:omothol",
+    "abyssalcraft:dark_realm",
+    "abyssalcraft:purged"
+  ]
+}

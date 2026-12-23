@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "abyssalcraft:darklands_forest"
+  ],
+  "features": [
+    "abyssalcraft:darklands_oak_tree"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#%#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:omotholflesh"
+  },
+  "%": {
+   "item": "abyssalcraft:omothol_essence"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:skin_omothol"
+ }
+}

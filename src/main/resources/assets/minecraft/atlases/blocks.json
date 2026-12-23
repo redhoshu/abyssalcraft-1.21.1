@@ -1,0 +1,11 @@
+{
+  "sources": [
+    { "type": "single", "resource": "abyssalcraft:model/blocks/cthulhustatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/hasturstatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/jzaharstatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/azathothstatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/nyarlathotepstatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/yogsothothstatue" },
+    { "type": "single", "resource": "abyssalcraft:model/blocks/shubniggurathstatue" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  " % ",
+  " % "
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:ethaxium_ingot"
+  },
+  "%": {
+   "item": "abyssalcraft:ethaxium_brick"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:ethaxium_pickaxe"
+ }
+}

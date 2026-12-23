@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:magnesium_crystal_shard"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:magnesium_crystal_fragment",
+  "count": 9
+ }
+}

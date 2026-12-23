@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:abyssal_stalagmite_biomes",
+  "features": [
+    "abyssalcraft:abyssal_stalagmite"
+  ],
+  "step": "surface_structures"
+}

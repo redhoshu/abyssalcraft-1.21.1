@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:shoggoth_lair_swamps",
+  "features": [
+    "abyssalcraft:overworld_shoggoth_lair_swamp"
+  ],
+  "step": "surface_structures"
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:abyssalnite_helmet",
+    "abyssalcraft:refined_coralium_helmet",
+    "abyssalcraft:plated_coralium_helmet",
+    "abyssalcraft:depths_helmet",
+    "abyssalcraft:dreadium_helmet",
+    "abyssalcraft:dreadium_samurai_helmet",
+    "abyssalcraft:ethaxium_helmet"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "temperature": 0.6,
+  "downfall": 0.2,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 657938,
+    "fog_color": 394764,
+    "water_color": 2234931,
+    "water_fog_color": 657426
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "abyssalcraft:shadow_creature",
+        "weight": 60,
+        "minCount": 1,
+        "maxCount": 5
+      },
+      {
+        "type": "abyssalcraft:shadow_monster",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalcraft:shadow_beast",
+        "weight": 10,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:shadow_ghoul",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:lesser_shoggoth",
+        "weight": 3,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:shoggoth",
+        "weight": 3,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "abyssalcraft:greater_shoggoth",
+        "weight": 1,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

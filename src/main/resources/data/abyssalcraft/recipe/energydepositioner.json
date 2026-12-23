@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "%&%",
+  "#@#"
+ ],
+ "key": {
+  "@": {
+   "item": "abyssalcraft:pe_relay"
+  },
+  "#": {
+   "item": "abyssalcraft:monolithstone"
+  },
+  "%": {
+   "item": "abyssalcraft:shadow_gem"
+  },
+  "&": {
+   "item": "abyssalcraft:transmutation_gem"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:energy_depositioner"
+ }
+}

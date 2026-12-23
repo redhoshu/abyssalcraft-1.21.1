@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "&%&",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dreadstone_brick"
+  },
+  "%": {
+   "item": "minecraft:furnace"
+  },
+  "&": {
+   "item": "abyssalcraft:dreadium_block"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:crystallizer"
+ }
+}

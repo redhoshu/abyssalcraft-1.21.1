@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "abyssalcraft:nugget_ethaxium",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:ethaxium_chestplate"
+  },
+  "cookingtime": 200,
+  "group": "abyssalcraft_armor",
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 1.0
+}

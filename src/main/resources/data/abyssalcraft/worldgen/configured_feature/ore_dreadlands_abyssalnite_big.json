@@ -1,0 +1,21 @@
+{
+  "config": {
+    "targets": [
+      {
+        "Name": "abyssalcraft:dreadstone"
+      }
+    ],
+    "min_y": 5,
+    "min_veins": 6,
+    "max_size": 20,
+    "max_veins": 6,
+    "dimension": "abyssalcraft:dreadlands",
+    "max_y": 55,
+    "ore": {
+      "Name": "abyssalcraft:dreadlands_abyssalnite_ore"
+    },
+    "gate": "generate_dreadlands_abyssalnite_ore",
+    "min_size": 8
+  },
+  "type": "abyssalcraft:ore_veins"
+}

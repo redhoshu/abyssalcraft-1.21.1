@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:abyssal_wasteland",
+  "features": [
+    "abyssalcraft:abyssal_stone_lake"
+  ],
+  "step": "lakes"
+}

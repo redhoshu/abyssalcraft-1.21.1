@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##",
+  "#%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:skin_abyssalwasteland"
+  },
+  "%": {
+   "item": "abyssalcraft:necronomicon"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:necronomicon_abyssal_wasteland"
+ }
+}

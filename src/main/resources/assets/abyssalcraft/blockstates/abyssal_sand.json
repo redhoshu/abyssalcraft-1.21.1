@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "abyssalcraft:block/abyssal_sand"
+      },
+      {
+        "model": "abyssalcraft:block/abyssal_sand",
+        "y": 180
+      }
+    ]
+  }
+}

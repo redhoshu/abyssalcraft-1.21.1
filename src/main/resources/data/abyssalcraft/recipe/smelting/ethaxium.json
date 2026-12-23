@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:ethaxium_brick",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:ethaxium"
+  },
+  "cookingtime": 200,
+  "experience": 0.2,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

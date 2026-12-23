@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:coralium_cobblestone"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:coralium_cobblestone_stairs",
+  "count": 4
+ }
+}

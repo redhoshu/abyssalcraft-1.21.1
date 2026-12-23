@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "active=false,facing=east,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 90
+    },
+    "active=false,facing=east,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 90
+    },
+    "active=false,facing=north,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer"
+    },
+    "active=false,facing=north,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet"
+    },
+    "active=false,facing=south,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 180
+    },
+    "active=false,facing=south,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 180
+    },
+    "active=false,facing=west,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 270
+    },
+    "active=false,facing=west,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 270
+    },
+    "active=true,facing=east,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 90
+    },
+    "active=true,facing=east,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 90
+    },
+    "active=true,facing=north,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer"
+    },
+    "active=true,facing=north,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet"
+    },
+    "active=true,facing=south,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 180
+    },
+    "active=true,facing=south,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 180
+    },
+    "active=true,facing=west,tablet=false": {
+      "model": "abyssalcraft:block/statetransformer",
+      "y": 270
+    },
+    "active=true,facing=west,tablet=true": {
+      "model": "abyssalcraft:block/statetransformer_tablet",
+      "y": 270
+    }
+  }
+}

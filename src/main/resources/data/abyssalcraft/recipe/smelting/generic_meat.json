@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:cooked_generic_meat",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:generic_meat"
+  },
+  "cookingtime": 200,
+  "experience": 0.35,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

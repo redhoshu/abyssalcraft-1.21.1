@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:shrine_biomes",
+  "features": [
+    "abyssalcraft:overworld_ritual_grounds",
+    "abyssalcraft:overworld_ritual_grounds_columns"
+  ],
+  "step": "surface_structures"
+}

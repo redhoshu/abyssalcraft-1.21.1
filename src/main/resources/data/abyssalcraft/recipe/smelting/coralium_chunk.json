@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:refined_coralium_ingot",
+    "count": 2
+  },
+  "ingredient": {
+    "item": "abyssalcraft:coralium_chunk"
+  },
+  "cookingtime": 200,
+  "experience": 3.0,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

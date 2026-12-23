@@ -1,0 +1,20 @@
+{
+  "type": "abyssalcraft:abyssal_wasteland",
+  "generator": {
+    "type": "abyssalcraft:ac",
+    "biome_source": {
+      "type": "abyssalcraft:ac",
+      "biomes": [
+        "abyssalcraft:abyssal_wasteland",
+        "abyssalcraft:abyssal_desert",
+        "abyssalcraft:abyssal_plateau",
+        "abyssalcraft:abyssal_swamp",
+        "abyssalcraft:coralium_lake",
+        "abyssalcraft:darklands_plains",
+        "abyssalcraft:darklands_forest",
+        "abyssalcraft:darklands_mountains"
+      ]
+    },
+    "profile": "abyssal_wasteland"
+  }
+}

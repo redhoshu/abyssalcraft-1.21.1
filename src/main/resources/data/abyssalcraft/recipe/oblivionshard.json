@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "#%#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:shadow_gem"
+  },
+  "%": {
+   "item": "abyssalcraft:transmutation_gem"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:shard_of_oblivion"
+ }
+}

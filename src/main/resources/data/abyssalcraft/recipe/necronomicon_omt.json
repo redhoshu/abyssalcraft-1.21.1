@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##",
+  "#%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:skin_omothol"
+  },
+  "%": {
+   "item": "abyssalcraft:necronomicon_dreadlands"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:necronomicon_omothol"
+ }
+}

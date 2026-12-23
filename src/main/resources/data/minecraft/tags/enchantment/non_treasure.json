@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:light_pierce",
+    "abyssalcraft:iron_wall",
+    "abyssalcraft:sapping",
+    "abyssalcraft:multi_rend",
+    "abyssalcraft:blinding_light"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "config": {
+    "targets": [
+      {
+        "Name": "minecraft:stone"
+      }
+    ],
+    "min_y": 0,
+    "min_veins": 3,
+    "max_size": 5,
+    "max_veins": 3,
+    "dimension": "",
+    "max_y": 29,
+    "ore": {
+      "Name": "abyssalcraft:nitre_ore"
+    },
+    "gate": "generate_nitre_ore",
+    "min_size": 4
+  },
+  "type": "abyssalcraft:ore_veins"
+}

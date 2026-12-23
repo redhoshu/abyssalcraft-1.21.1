@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:coralium",
+    "abyssalcraft:dread",
+    "abyssalcraft:antimatter",
+    "abyssalcraft:shadow",
+    "abyssalcraft:acid",
+    "abyssalcraft:hardcore_cramming",
+    "abyssalcraft:hardcore_mob_attack",
+    "abyssalcraft:spell_piercing"
+  ]
+}

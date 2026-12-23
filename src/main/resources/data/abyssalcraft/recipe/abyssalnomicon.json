@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#$#",
+  "%&%",
+  "#%#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:ethaxium_ingot"
+  },
+  "$": {
+   "item": "abyssalcraft:essence_of_the_gatekeeper"
+  },
+  "%": {
+   "item": "abyssalcraft:eldritch_scale"
+  },
+  "&": {
+   "item": "abyssalcraft:necronomicon_omothol"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:abyssalnomicon"
+ }
+}

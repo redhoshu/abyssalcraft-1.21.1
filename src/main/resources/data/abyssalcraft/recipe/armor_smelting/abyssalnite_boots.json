@@ -1,0 +1,14 @@
+{
+  "result": {
+    "id": "abyssalcraft:abyssalnite_ingot",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:abyssalnite_boots"
+  },
+  "cookingtime": 200,
+  "group": "abyssalcraft_armor",
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 1.0
+}

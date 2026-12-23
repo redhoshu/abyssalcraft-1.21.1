@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#%#",
+  "#&#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:monolithstone"
+  },
+  "%": {
+   "item": "abyssalcraft:shard_of_oblivion"
+  },
+  "&": {
+   "item": "abyssalcraft:shadow_gem"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:rending_pedestal"
+ }
+}

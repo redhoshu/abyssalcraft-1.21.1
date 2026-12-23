@@ -1,0 +1,26 @@
+# ===== 构建与运行产物 =====
+build/
+.gradle/
+out/
+run/
+libs/
+tools/out/
+*.class
+
+# ===== 原作参考（反编译源码，不入库）=====
+_reference/
+
+# ===== 压缩包 / 审计文档（只保留代码）=====
+*.zip
+*.md
+!README.md
+
+# ===== 原作作者明确拒绝授权的素材：贴图 / 模型 / 音频 / 位图字体 =====
+src/main/resources/assets/*/textures/
+src/main/resources/assets/*/models/
+src/main/resources/assets/*/objmodels/
+src/main/resources/assets/*/sounds/
+src/main/resources/assets/*/font/
+src/main/resources/assets/*/sounds.json
+src/generated/resources/assets/*/textures/
+src/generated/resources/assets/*/models/

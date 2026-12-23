@@ -1,0 +1,11 @@
+{
+  "type": "abyssalcraft:dark_realm",
+  "generator": {
+    "type": "abyssalcraft:ac",
+    "biome_source": {
+      "type": "abyssalcraft:ac",
+      "biomes": [ "abyssalcraft:dark_realm" ]
+    },
+    "profile": "dark_realm"
+  }
+}

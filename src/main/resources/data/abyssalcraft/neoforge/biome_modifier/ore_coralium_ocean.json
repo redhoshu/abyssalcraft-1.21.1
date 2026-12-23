@@ -1,0 +1,14 @@
+{
+  "features": [
+    "abyssalcraft:ore_coralium_ocean"
+  ],
+  "step": "underground_ores",
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:ocean",
+    "minecraft:cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:warm_ocean",
+    "minecraft:frozen_ocean"
+  ]
+}

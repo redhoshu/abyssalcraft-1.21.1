@@ -1,0 +1,41 @@
+{
+  "size": [
+    8,
+    5,
+    9
+  ],
+  "markers": [
+    {
+      "meta": "redstone_torch",
+      "pos": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "meta": "redstone_torch:south",
+      "pos": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "redstone_torch:south",
+      "pos": [
+        5,
+        2,
+        2
+      ]
+    },
+    {
+      "meta": "redstone_torch",
+      "pos": [
+        6,
+        2,
+        7
+      ]
+    }
+  ]
+}

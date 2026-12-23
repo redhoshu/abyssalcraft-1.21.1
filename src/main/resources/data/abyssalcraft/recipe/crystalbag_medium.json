@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#%#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:skin_abyssalwasteland"
+  },
+  "%": {
+   "item": "abyssalcraft:crystal_bag_small"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:crystal_bag_medium"
+ }
+}

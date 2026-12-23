@@ -1,0 +1,21 @@
+{
+  "config": {
+    "targets": [
+      {
+        "Name": "minecraft:stone"
+      }
+    ],
+    "min_y": -20,
+    "min_veins": 12,
+    "max_size": 8,
+    "max_veins": 12,
+    "dimension": "",
+    "max_y": 19,
+    "ore": {
+      "Name": "abyssalcraft:coralium_ore"
+    },
+    "gate": "generate_coralium_ore",
+    "min_size": 8
+  },
+  "type": "abyssalcraft:ore_veins"
+}

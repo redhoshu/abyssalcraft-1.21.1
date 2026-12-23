@@ -1,0 +1,8 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "dark_offspring_double",
+  "biomes": [
+    "abyssalcraft:darklands_forest",
+    "minecraft:dark_forest"
+  ]
+}

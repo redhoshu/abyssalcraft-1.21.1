@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:abyssalnite_ingot"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:nugget_abyssalnite",
+  "count": 9
+ }
+}

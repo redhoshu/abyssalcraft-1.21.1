@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:magnesia_crystal"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:magnesia_crystal_cluster"
+ }
+}

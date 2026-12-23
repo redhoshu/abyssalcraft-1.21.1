@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 8,
+    "salt": 24680139
+  },
+  "structures": [
+    {
+      "structure": "abyssalcraft:omothol_tower",
+      "weight": 1
+    }
+  ]
+}

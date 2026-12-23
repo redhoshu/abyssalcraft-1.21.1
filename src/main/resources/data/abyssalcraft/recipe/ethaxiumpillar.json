@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#%",
+  "#%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:ethaxium_brick"
+  },
+  "%": {
+   "item": "abyssalcraft:ethaxium"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:ethaxium_pillar",
+  "count": 2
+ }
+}

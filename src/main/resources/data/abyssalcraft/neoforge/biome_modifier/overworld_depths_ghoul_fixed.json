@@ -1,0 +1,16 @@
+{
+  "type": "abyssalcraft:config_spawns",
+  "group": "depths_ghoul_fixed",
+  "biomes": [
+    "minecraft:ocean",
+    "minecraft:deep_ocean",
+    "minecraft:frozen_ocean",
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:beach",
+    "minecraft:snowy_beach",
+    "minecraft:stony_shore",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp"
+  ]
+}

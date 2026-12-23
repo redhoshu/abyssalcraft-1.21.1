@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:abyssalnite_crystal_cluster"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:abyssalnite_crystal",
+  "count": 9
+ }
+}

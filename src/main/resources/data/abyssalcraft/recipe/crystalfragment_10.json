@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "#%#",
+  " # "
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:hydrogen_crystal_fragment"
+  },
+  "%": {
+   "item": "abyssalcraft:carbon_crystal_fragment"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:methane_crystal_fragment"
+ }
+}

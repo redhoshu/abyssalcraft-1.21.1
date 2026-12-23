@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:cracked_darkstone_brick",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:darkstone_brick"
+  },
+  "cookingtime": 200,
+  "experience": 0.1,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

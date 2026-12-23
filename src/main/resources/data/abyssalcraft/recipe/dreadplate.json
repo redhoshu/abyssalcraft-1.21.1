@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#%#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dreadium_ingot"
+  },
+  "%": {
+   "item": "abyssalcraft:dread_cloth"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dread_plate"
+ }
+}

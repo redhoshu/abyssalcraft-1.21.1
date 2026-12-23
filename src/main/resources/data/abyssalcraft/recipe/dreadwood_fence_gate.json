@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#W#",
+  "#W#"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:stick"
+  },
+  "W": {
+   "item": "abyssalcraft:dreadwood_planks"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dreadwood_fence_gate"
+ }
+}

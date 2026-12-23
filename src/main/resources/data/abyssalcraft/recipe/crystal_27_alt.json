@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:beryl_crystal_shard"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:beryl_crystal"
+ }
+}

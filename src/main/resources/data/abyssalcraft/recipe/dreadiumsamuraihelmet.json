@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " # ",
+  "%&%"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dreadium_ingot"
+  },
+  "%": {
+   "item": "abyssalcraft:dread_plate"
+  },
+  "&": {
+   "item": "abyssalcraft:dreadium_helmet"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dreadium_samurai_helmet"
+ }
+}

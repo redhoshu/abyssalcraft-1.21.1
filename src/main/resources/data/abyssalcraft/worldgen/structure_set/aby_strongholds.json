@@ -1,0 +1,16 @@
+{
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 32,
+    "spread": 3,
+    "count": 128,
+    "preferred_biomes": "#abyssalcraft:abyssal_wasteland",
+    "salt": 14357619
+  },
+  "structures": [
+    {
+      "structure": "abyssalcraft:aby_stronghold",
+      "weight": 1
+    }
+  ]
+}

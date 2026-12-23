@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "## ",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dreadstone_cobblestone"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dreadstone_cobblestone_stairs",
+  "count": 4
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:ethaxium_brick"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:ethaxium_fence",
+  "count": 6
+ }
+}

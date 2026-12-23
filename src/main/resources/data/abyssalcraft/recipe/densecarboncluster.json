@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#%#",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:carbon_cluster"
+  },
+  "%": {
+   "item": "minecraft:obsidian"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dense_carbon_cluster"
+ }
+}

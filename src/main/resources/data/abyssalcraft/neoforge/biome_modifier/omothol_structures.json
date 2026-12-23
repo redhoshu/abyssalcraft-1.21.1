@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#abyssalcraft:omothol",
+  "features": [
+    "abyssalcraft:omothol_temple",
+    "abyssalcraft:omothol_tower",
+    "abyssalcraft:omothol_storage",
+    "abyssalcraft:shoggoth_lair",
+    "abyssalcraft:graveyard_small"
+  ],
+  "step": "surface_structures"
+}

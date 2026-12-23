@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalcraft:dreadstone",
+    "abyssalcraft:dreadstone_cobblestone",
+    "abyssalcraft:dreadstone_cobblestone_slab",
+    "abyssalcraft:dreadstone_cobblestone_stairs",
+    "abyssalcraft:dreadstone_cobblestone_wall",
+    "abyssalcraft:dreadstone_brick",
+    "abyssalcraft:chiseled_dreadstone_brick",
+    "abyssalcraft:cracked_dreadstone_brick",
+    "abyssalcraft:dreadstone_brick_slab",
+    "abyssalcraft:dreadstone_brick_stairs",
+    "abyssalcraft:dreadstone_brick_fence",
+    "abyssalcraft:elysian_stone",
+    "abyssalcraft:elysian_cobblestone",
+    "abyssalcraft:elysian_cobblestone_slab",
+    "abyssalcraft:elysian_cobblestone_stairs",
+    "abyssalcraft:elysian_cobblestone_wall",
+    "abyssalcraft:elysian_stone_brick",
+    "abyssalcraft:chiseled_elysian_stone_brick",
+    "abyssalcraft:cracked_elysian_stone_brick",
+    "abyssalcraft:elysian_stone_brick_slab",
+    "abyssalcraft:elysian_stone_brick_stairs",
+    "abyssalcraft:elysian_stone_brick_fence",
+    "abyssalcraft:dreadlands_abyssalnite_ore",
+    "abyssalcraft:dreaded_abyssalnite_ore",
+    "abyssalcraft:liquified_coralium_ore"
+  ]
+}

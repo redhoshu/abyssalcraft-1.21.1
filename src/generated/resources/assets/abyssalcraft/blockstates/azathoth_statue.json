@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "amplifier=0,facing=east": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=0,facing=north": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=0,facing=south": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=0,facing=west": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=1,facing=east": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=1,facing=north": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=1,facing=south": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=1,facing=west": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=2,facing=east": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=2,facing=north": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=2,facing=south": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=2,facing=west": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=3,facing=east": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=3,facing=north": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=3,facing=south": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    },
+    "amplifier=3,facing=west": {
+      "model": "abyssalcraft:block/azathoth_statue_block"
+    }
+  }
+}

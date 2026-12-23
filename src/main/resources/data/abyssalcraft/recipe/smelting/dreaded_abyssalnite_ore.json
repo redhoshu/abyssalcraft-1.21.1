@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:abyssalnite_ingot",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:dreaded_abyssalnite_ore"
+  },
+  "cookingtime": 200,
+  "experience": 3.0,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

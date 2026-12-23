@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "active=false,facing=east": {
+      "model": "abyssalcraft:block/transmutator",
+      "y": 90
+    },
+    "active=false,facing=north": {
+      "model": "abyssalcraft:block/transmutator"
+    },
+    "active=false,facing=south": {
+      "model": "abyssalcraft:block/transmutator",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "abyssalcraft:block/transmutator",
+      "y": 270
+    },
+    "active=true,facing=east": {
+      "model": "abyssalcraft:block/transmutator_active",
+      "y": 90
+    },
+    "active=true,facing=north": {
+      "model": "abyssalcraft:block/transmutator_active"
+    },
+    "active=true,facing=south": {
+      "model": "abyssalcraft:block/transmutator_active",
+      "y": 180
+    },
+    "active=true,facing=west": {
+      "model": "abyssalcraft:block/transmutator_active",
+      "y": 270
+    }
+  }
+}

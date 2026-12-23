@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "abyssalcraft:block/gatekeeper_minion_spawner"
+    }
+  }
+}

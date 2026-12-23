@@ -1,0 +1,13 @@
+{
+  "result": {
+    "id": "abyssalcraft:darkstone",
+    "count": 1
+  },
+  "ingredient": {
+    "item": "abyssalcraft:darkstone_cobblestone"
+  },
+  "cookingtime": 200,
+  "experience": 0.1,
+  "type": "minecraft:smelting",
+  "category": "misc"
+}

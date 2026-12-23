@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "abyssalcraft_armor",
+  "ingredient": {
+    "item": "minecraft:leather_helmet"
+  },
+  "result": {
+    "id": "minecraft:leather",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

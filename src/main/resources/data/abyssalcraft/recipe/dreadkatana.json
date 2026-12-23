@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "% "
+ ],
+ "key": {
+  "#": {
+   "item": "abyssalcraft:dreadium_katana_blade"
+  },
+  "%": {
+   "item": "abyssalcraft:dreadium_katana_hilt"
+  }
+ },
+ "result": {
+  "id": "abyssalcraft:dreadium_katana"
+ }
+}
